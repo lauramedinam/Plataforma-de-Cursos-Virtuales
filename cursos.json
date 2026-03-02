@@ -1,0 +1,62 @@
+[
+  {
+    "Nombre": "Programación en Python",
+    "Categoria": "Informática",
+    "Nivel": "Intermedio",
+    "Precio": 250.000,
+    "Duracion": "40 horas",
+    "Instructor": {
+      "Nombre": "Ana",
+      "Apellido": "Moncayo",
+      "Telefono": "3012345678"
+    }
+  },
+  {
+    "Nombre": "Psicología y Comportamiento",
+    "Categoria": "Salud",
+    "Nivel": "Avanzado",
+    "Precio": 560.000,
+    "Duracion": "80 horas",
+    "Instructor": {
+      "Nombre": "Sofía",
+      "Apellido": "Herrera",
+      "Telefono": "3056789012"
+    }
+  },
+  {
+    "Nombre": "Marketing Digital",
+    "Categoria": "Negocios",
+    "Nivel": "Básico",
+    "Precio": 150.000,
+    "Duracion": "30 horas",
+    "Instructor": {
+      "Nombre": "Carlos",
+      "Apellido": "García",
+      "e-mail": "Carlosg10@gamail.com"
+    }
+  },
+  {
+    "Nombre": "Diseño Gráfico",
+    "Categoria": "Arte",
+    "Nivel": "Intermedio",
+    "Precio": 200.000,
+    "Duracion": "50 horas",
+    "Instructor": {
+      "Nombre": "Laura",
+      "Apellido": "Martínez",
+      "Telefono": "3023456789"
+    }
+  },
+  {
+    "Nombre": "Finanzas Personales",
+    "Categoria": "Finanzas",
+    "Nivel": "Básico",
+    "Precio": 100.000,
+    "Duracion": "20 horas",
+    "Instructor": {
+      "Nombre": "Diego",
+      "Apellido": "Fernández",
+      "Telefono": "3045678901"
+    }
+  }
+]

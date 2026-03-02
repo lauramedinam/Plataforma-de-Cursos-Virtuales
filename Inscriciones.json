@@ -1,0 +1,42 @@
+[
+  {
+    "Documento": "1002456789",
+    "Curso": "Programación en Python",
+    "FechaInscripcion": "2026-02-15",
+    "Estado": "Activo",
+    "Pago": {
+      "Monto": 250000,
+      "Metodo": "Tarjeta de crédito"
+    }
+  },
+  {
+    "Documento": "1009876543",
+    "Curso": "Psicología y Comportamiento",
+    "FechaInscripcion": "2026-02-16",
+    "Estado": "Activo",
+    "Pago": {
+      "Monto": 240000,
+      "Metodo": "Transferencia bancaria"
+    }
+  },
+  {
+    "Documento": "1012233445",
+    "Curso": "Matemáticas Avanzadas",
+    "FechaInscripcion": "2026-02-17",
+    "Estado": "Pendiente",
+    "Pago": {
+      "Monto": 200000,
+      "Metodo": "Efectivo"
+    }
+  },
+  {
+    "Documento": "1023344556",
+    "Curso": "Diseño Gráfico",
+    "FechaInscripcion": "2026-02-18",
+    "Estado": "Activo",
+    "Pago": {
+      "Monto": 220000,
+      "Metodo": "Tarjeta de crédito"
+    }
+  }
+]

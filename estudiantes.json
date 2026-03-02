@@ -1,0 +1,72 @@
+[
+  {
+    "Documento": "1002456789",
+    "Nombre": "Carlos Martínez",
+    "Correo": "carlos.martinez@gmail.com",
+    "Edad": 22,
+    "Direccion": {
+      "Calle": "Calle 12#23-27",
+      "Ciudad": "Cali",
+      "Pais": "Colombia"
+    },
+    "Departamento": "Cauca",
+    "Codigo": "L2026",
+    "Cursos": ["Base de Datos", "Matemáticas"]
+  },
+  {
+    "Documento": "1009876543",
+    "Nombre": "Ana Rodríguez",
+    "Correo": "ana.rodriguez@gmail.com",
+    "Edad": 25,
+    "Direccion": {
+      "Calle": "Carrera 15#10-45",
+      "Ciudad": "Cali",
+      "Pais": "Colombia"
+    },
+    "Departamento": "Cauca",
+    "Codigo": "C2026",
+    "Cursos": ["Programación", "Estadística"]
+  },
+  {
+  "Documento": "1012233445",
+    "Nombre": "Luis Gómez",
+    "Correo": "luis.gomez@gmail.com",
+    "Edad": 21,
+    "Direccion": {
+      "Calle": "Av. 3 Norte #25-18",
+      "Ciudad": "Cali",
+      "Pais": "Colombia"
+    },
+    "Departamento": "Cauca",
+    "Codigo": "M2026",
+    "Cursos": ["Algoritmos", "Estructura de Datos"]
+  },
+  {
+    "Documento": "1023344556",
+    "Nombre": "Mariana López",
+    "Correo": "mariana.lopez@hotmail.com",
+    "Edad": 23,
+    "Direccion": {
+      "Calle": "Calle 50 #40-22",
+      "Ciudad": "Cali",
+      "Pais": "Colombia"
+    },
+    "Departamento": "Cauca",
+    "Codigo": "T2026",
+    "Cursos": ["Derecho Civil", "Constitución Política"]
+  },
+  {
+    "Documento": "1034455667",
+    "Nombre": "Diego Fernández",
+    "Correo": "diego.fernandez@outlook.com",
+    "Edad": 23,
+    "Direccion": {
+      "Calle": "Carrera 7 #80-10",
+      "Ciudad": "Cali",
+      "Pais": "Colombia"
+    },
+    "Departamento": "Cauca",
+    "Codigo": "B2026",
+    "Cursos": ["Arquitectura", "Diseño Urbano"]
+  }
+]
